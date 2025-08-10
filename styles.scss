@@ -1,0 +1,47 @@
+$radius: 15px;
+
+@mixin btn-size($size) {
+    height: $size;
+    width: $size;   
+    &:hover { 
+        height: calc($size + 10px);
+        width: calc($size + 10px);
+    }
+}
+
+.btn {
+    font-size: 20px;
+    border-radius: $radius;
+    border: 1px solid black;
+    &:hover { 
+        background-color: white;
+    }
+
+        &-footer-yellow,
+        &-yellow {
+        background-color: yellow;
+        }
+
+        &-footer-blue,    
+        &-blue {
+        background-color: blue;
+        }
+
+        &-footer-green,   
+        &-green {
+        background-color: green;
+        }
+}
+
+.ctn {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 200px;
+    height: 300px;
+    border-radius: $radius;
+    background-color: grey;
+}
+
+.btn-footer {
+    @include btn-size(100px); 
+}

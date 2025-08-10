@@ -1,0 +1,313 @@
+@import "colors";
+@import "reset";
+@import "typography";
+
+$wrapper-width: 800px;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  position: sticky;
+}
+
+.logo {
+  height: 100%;
+  width: auto;
+}
+
+.nav {
+  margin: auto auto auto 40px;
+}
+
+.nav * {
+  color: black;
+}
+
+.main {
+  max-width: $wrapper-width;
+}
+
+.centered {
+  margin: 0 auto;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;  
+  align-items: center;
+}
+
+.viddeo-wrapper {
+  position: relative;
+}
+
+.btn {
+  color: rgb(255, 255, 255);
+  height: 35px;
+  padding: 0 10px 0 10px;
+  border: 0;
+  border-radius: 2px;
+
+  &--transparent {
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+    color: black;
+  }
+
+  &--black {
+    background-color: rgb(0, 0, 0);
+  }
+
+  &--blue {
+    background-color: $blue;
+  }
+  &--round {
+    border-radius: 30px;
+  }
+  &--drop-shadow {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  &--footer-banner {
+    background-color: rgb(255, 255, 255);
+    color: $blue;
+    height: 45px;
+    width: 120px;
+    font-size: 16px;
+    margin-right: 20px;
+  }
+
+  &--watch-more {
+    position: relative;
+    z-index: 2;
+    transform: translate(-50%, -50%);
+    left: 50%;
+  }
+
+  &--ctn {
+    display: flex;
+    justify-content: center;
+
+    &--main {
+      gap: 0.25rem;
+      margin: 2rem 0 2rem 0;
+    }
+
+    &--case-studies {
+      gap: 0.4rem;
+      margin: 4rem 0 3rem 0;
+      display: flex;
+      justify-content: center;
+
+      &--grid-cell {
+        justify-content: left;
+      }
+    }
+  }
+}
+
+.main {
+
+  &--video {
+    width: 500px;
+    margin: 0 auto 0 auto;
+    display: flex;
+  }
+}
+
+
+
+.working-section {
+  
+
+  &--ctn {
+    width: 100%;
+    position: relative;
+  }
+
+  &--content {
+    max-width: $wrapper-width;
+    position: relative;
+    z-index: 2;
+  }
+
+  &--line {
+    width: 2px;
+    height: 70px;
+    background-color: $dark-gray;
+  }
+
+  &--image {
+    width: 500px;
+  }
+
+  &--bg {
+    background: $light-gray;
+    width: 100%;
+    height: 400px;
+    position: absolute;
+    top: 30px;
+    //margin-top: 50px;
+  }
+}
+
+.solutions--ctn {
+  margin-top: 50px;
+  position: relative;
+}
+
+.grid {
+  display: grid;
+  gap: 8px;
+  margin: 0 auto 0 auto;
+
+  &--solutions {
+    grid-template-columns: repeat(3, 1fr);
+    top: 0px;
+    z-index: 6;
+    position: relative;
+    max-width: $wrapper-width;
+  }
+
+  &--case-studies {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1100px;
+  }
+
+  &--bg {
+    position: absolute;
+    border: solid black 2px;
+    top: 250px;
+    z-index: 5;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+}
+
+.grid-cell {
+  &--solutions {
+    border: 1px solid rgb(155, 155, 155);
+    background-color: white;
+    
+
+    &--circle {
+      height: 50px;
+      width: 50px;
+      background-color: $blue;
+      border-radius: 50%;
+      margin-top: 10px;
+    }
+
+    &--title {
+    }
+
+    &--description {
+      text-align: center;
+    }
+  }
+
+  &--case-studies {
+    &--img {
+      width: 100%;
+    }
+
+    &--author-ctn {
+      display: flex;
+      flex-direction: row;
+    }
+
+    &--profile-pic--ctn {
+      height: 25px;
+      width: 25px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: $dark-gray;
+      border-radius: 50%;
+    }
+
+    &--profile-pic--content {
+      font-size: 12px;
+    }
+
+    &--author-name {
+      margin-left: 15px;
+    }
+  }
+}
+
+h1 {
+  text-align: center;
+  font-weight: 650;
+}
+
+h2 {
+  text-align: center;
+}
+
+h5 {
+  text-align: center;
+  text-justify: auto;
+}
+
+.footer-banner {
+  margin-top: 50px;
+  max-width: 1000px;
+  background-color: $blue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 180px;
+
+  &--text {
+    color: white;
+    margin-left: 20px;
+  }
+}
+
+.hr--footer{
+  width: 1200px;
+  margin-top: 20px;
+  
+  border: none;           
+  border-top: 1px solid $dark-gray; 
+  
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 30px;
+  width: 900px;
+  max-width: 85%;
+  font-size: 12px;
+
+  ul li:first-child,
+  div a{
+    margin-bottom: 20px;
+  }
+
+  ul li:not(:first-child):hover {      
+    text-decoration: underline;
+    cursor: pointer;
+    
+  }
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

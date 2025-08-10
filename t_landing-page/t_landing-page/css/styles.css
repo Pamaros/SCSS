@@ -1,0 +1,410 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+.bg-gray {
+  background: #fbfbfb;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: gainsboro;
+}
+a:hover {
+  cursor: pointer;
+}
+
+html {
+  font-size: 100%;
+} /*16px*/
+body {
+  background: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  line-height: 1.75;
+  color: #000000;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+h1, h2, h3, h4, h5 {
+  margin: 1rem 0 0.38rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 4.209rem;
+}
+
+h2 {
+  font-size: 3.157rem;
+}
+
+h3 {
+  font-size: 2.369rem;
+}
+
+h4 {
+  font-size: 1.777rem;
+}
+
+h5 {
+  font-size: 1.333rem;
+}
+
+small, .text_small {
+  font-size: 0.75rem;
+}
+
+.subtitle {
+  max-width: 75ch;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-top {
+  text-align: top;
+}
+
+@media all and (max-width: 768px) {
+  h1 {
+    font-size: 2.1045rem;
+  }
+  h2 {
+    font-size: 2.8413rem;
+  }
+  h3 {
+    font-size: 1.6583rem;
+  }
+  h4 {
+    font-size: 1.2439rem;
+  }
+  h5 {
+    font-size: 1rem;
+  }
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  position: sticky;
+}
+
+.logo {
+  height: 100%;
+  width: auto;
+}
+
+.nav {
+  margin: auto auto auto 40px;
+}
+
+.nav * {
+  color: black;
+}
+
+.main {
+  max-width: 800px;
+}
+
+.centered {
+  margin: 0 auto;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.viddeo-wrapper {
+  position: relative;
+}
+
+.btn {
+  color: rgb(255, 255, 255);
+  height: 35px;
+  padding: 0 10px 0 10px;
+  border: 0;
+  border-radius: 2px;
+}
+.btn--transparent {
+  background-color: rgba(255, 255, 255, 0);
+  border: none;
+  color: black;
+}
+.btn--black {
+  background-color: rgb(0, 0, 0);
+}
+.btn--blue {
+  background-color: #0064da;
+}
+.btn--round {
+  border-radius: 30px;
+}
+.btn--drop-shadow {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.btn--footer-banner {
+  background-color: rgb(255, 255, 255);
+  color: #0064da;
+  height: 45px;
+  width: 120px;
+  font-size: 16px;
+  margin-right: 20px;
+}
+.btn--watch-more {
+  position: relative;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  left: 50%;
+}
+.btn--ctn {
+  display: flex;
+  justify-content: center;
+}
+.btn--ctn--main {
+  gap: 0.25rem;
+  margin: 2rem 0 2rem 0;
+}
+.btn--ctn--case-studies {
+  gap: 0.4rem;
+  margin: 4rem 0 3rem 0;
+  display: flex;
+  justify-content: center;
+}
+.btn--ctn--case-studies--grid-cell {
+  justify-content: left;
+}
+
+.main--video {
+  width: 500px;
+  margin: 0 auto 0 auto;
+  display: flex;
+}
+
+.working-section--ctn {
+  width: 100%;
+  position: relative;
+}
+.working-section--content {
+  max-width: 800px;
+  position: relative;
+  z-index: 2;
+}
+.working-section--line {
+  width: 2px;
+  height: 70px;
+  background-color: #d7d7d7;
+}
+.working-section--image {
+  width: 500px;
+}
+.working-section--bg {
+  background: #fbfbfb;
+  width: 100%;
+  height: 400px;
+  position: absolute;
+  top: 30px;
+}
+
+.solutions--ctn {
+  margin-top: 50px;
+  position: relative;
+}
+
+.grid {
+  display: grid;
+  gap: 8px;
+  margin: 0 auto 0 auto;
+}
+.grid--solutions {
+  grid-template-columns: repeat(3, 1fr);
+  top: 0px;
+  z-index: 6;
+  position: relative;
+  max-width: 800px;
+}
+.grid--case-studies {
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1100px;
+}
+.grid--bg {
+  position: absolute;
+  border: solid black 2px;
+  top: 250px;
+  z-index: 5;
+  width: 100%;
+  height: 200px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.grid-cell--solutions {
+  border: 1px solid rgb(155, 155, 155);
+  background-color: white;
+}
+.grid-cell--solutions--circle {
+  height: 50px;
+  width: 50px;
+  background-color: #0064da;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+.grid-cell--solutions--description {
+  text-align: center;
+}
+.grid-cell--case-studies--img {
+  width: 100%;
+}
+.grid-cell--case-studies--author-ctn {
+  display: flex;
+  flex-direction: row;
+}
+.grid-cell--case-studies--profile-pic--ctn {
+  height: 25px;
+  width: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #d7d7d7;
+  border-radius: 50%;
+}
+.grid-cell--case-studies--profile-pic--content {
+  font-size: 12px;
+}
+.grid-cell--case-studies--author-name {
+  margin-left: 15px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 650;
+}
+
+h2 {
+  text-align: center;
+}
+
+h5 {
+  text-align: center;
+  text-justify: auto;
+}
+
+.footer-banner {
+  margin-top: 50px;
+  max-width: 1000px;
+  background-color: #0064da;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 180px;
+}
+.footer-banner--text {
+  color: white;
+  margin-left: 20px;
+}
+
+.hr--footer {
+  width: 1200px;
+  margin-top: 20px;
+  border: none;
+  border-top: 1px solid #d7d7d7;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 30px;
+  width: 900px;
+  max-width: 85%;
+  font-size: 12px;
+}
+.footer ul li:first-child,
+.footer div a {
+  margin-bottom: 20px;
+}
+.footer ul li:not(:first-child):hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}/*# sourceMappingURL=styles.css.map */
